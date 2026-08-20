@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/gridstyle.css">
+</head>
+<body>
+        <header>
+            <img src="images/header.jpg" alt="logo">
+        </header>
+    </div>
+    <div class="container">
+        <hr>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Products</a>
+        </nav>
+    </div>
+    <div class="container">
+        <hr>
+        <div class="content-wrapper">
+            <article>
+                <div class="item">
+                    <h2>ยินดีตอนรับสู่ร้านของเรา</h2>
+                    <p>เรามีสินค้าหลากหลายและราคาพิเศษสำหรับคุณ</p>
+                    <img src="images/shop.jpg" alt="shop">
+                </div>
+                <div class="item block-divider">
+                    <h2>ร้านอยู่จังหวัดปราจีนบุรี</h2>
+                    <p>การเดินทางสะดวกเข้าได้สองทาง</p>
+                    <img src="images/map.png" alt="map">
+                </div>
+            </article>
+            <article class="sidebar">
+                <div class="from">
+                    <h3>สมัครสมาชิก</h3>
+                    <form>
+                        <label for="fname">ชื่อ</label>
+                        <input type="text" id="fname" name="fname" placeholder="ชื่อจริง" required>
+                        <label for="lname">นามสกุล</label>
+                        <input type="text" id="lname" name="lname" placeholder="นามสกุล" required>
+                        <label for="email">อีเมล</label>
+                        <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                        <label for="password">รหัสผ่าน</label>
+                        <input type="password" id="password" name="password" placeholder="อย่างน้อย 8 ตัวอักษร" required>
+                        <label for="confirm-password">ยืนยันรหัสผ่าน</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="ยืนยันรหัสผ่าน" required>
+                        <label for="tel">เบอร์โทรศัพท์</label>
+                        <input type="tel" id="tel" name="tel" placeholder="083-xxx-xxxx" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+                        <label>เพศ</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="gender" value="male"> ชาย</label>
+                            <label><input type="radio" name="gender" value="female"> หญิง</label>
+                            <label><input type="radio" name="gender" value="unspecified"> ไม่ระบุ</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="news"> รับข่าวสาร</label>
+                            <label><input type="checkbox" name="promotion"> โปรโมชั่น</label>
+                            <label><input type="checkbox" name="activity"> กิจกรรม</label>
+                        </div>
+                        <label for="member-type">ประเภทสมาชิก</label>
+                        <select id="member-type" name="member-type">
+                            <option value="regular">ธรรมดา</option>
+                            <option value="regular">ไม่ธรรมดา</option>
+                            <option value="vip">VIP</option>
+                            <option value="premium">Premium</option>
+                        </select>
+                        <div class="agree">
+                            <label><input type="checkbox" required> ยอมรับข้อกำหนดและเงื่อนไข</label>
+                        </div>
+                        <input class="form-sr" type="submit" value="สมัครสมาชิก">
+                    </form>
+                    <p class="note">เราเคารพข้อมูลของคุณเป็นความลับ</p>
+                </div>
+            </article>
+        </div>
+    </div>
+    <div class="container">
+        <footer>
+            <img src="images/footer.jpg" alt="footer">
+        </footer>
+</body>
+</html>

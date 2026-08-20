@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+}
+header img {
+    width: 100%;
+}
+nav {
+    padding: 20px;
+    background-color: rgba(45, 132, 255, 0.814);
+}
+nav a {
+    margin-right: 10px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+nav a:hover {
+    color: #001aff; 
+}
+article {
+    color: rgb(1, 1, 1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: auto;
+    padding: 20px;
+    background-color: rgba(74, 146, 247, 0.814);
+}
+hr {
+    border: none;
+}
+article.sidebar {
+    color: rgb(1, 1, 1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: auto;
+    padding: 20px;
+    background-color: rgba(74, 146, 247, 0.814);
+}
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 60% 38%;
+    gap: 20px;
+}
+article img {
+    max-width: 70%;
+    height: auto;
+    display: block;
+}
+footer img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+}
+.block-divider {
+    margin-top: 50px;
+    margin-left: -20px;
+    margin-right: -20px;
+    padding-top: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-top: 20px solid #ffffff;
+}
+.sidebar h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.3em;
+}
+
+.sidebar form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+.sidebar form input[type="text"],
+.sidebar form input[type="email"],
+.sidebar form input[type="password"],
+.sidebar form input[type="tel"],
+.sidebar form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95em;
+    background-color: #ffffff;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: block;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.checkbox-group {
+    display: flex;
+    margin-right: 10px
+}
+
+.sidebar input[type="radio"],
+.sidebar input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+.agree {
+    margin-top: 15px;
+    font-size: 0.85em;
+}
+
+.agree label {
+    font-weight: normal;
+}
+
+.form-sr {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #2952e3;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.form-sr:hover {
+    background-color: #1c3fb0;
+}
+
+.note {
+    font-size: 0.75em;
+    color: #333;
+    margin-top: 15px;
+    text-align: center;
+}
